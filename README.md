@@ -6,8 +6,7 @@ Unity 6000.3.11f1 ile geliştirilmiş, grid tabanlı bir match-3 puzzle oyununun
 
 ## 🎥 Gameplay Video
 
-👉 Video linki:  
-[VIDEO_LINK_HERE]
+👉 https://youtu.be/mfxmsKtx2y0
 
 ---
 
@@ -134,6 +133,32 @@ Data-driven yapı kullanılmıştır
 
 ---
 
+### Game Settings
+
+![GameSettings](Images/game_settings.png)
+
+---
+
+### Level Data
+
+![LevelData](Images/level_data.png)
+
+---
+
+## 🎯 Input Handling
+
+Case kapsamında Unity’nin yeni Input System’i kullanılmıştır.
+
+Bu nedenle klasik `OnMouse` eventleri yerine fizik tabanlı raycast tercih edilmiştir.
+
+Sebep:
+- Yeni Input System ile uyumlu çalışır  
+- Mouse ve touch input tek bir sistem üzerinden yönetilebilir  
+- World-space objelerle doğrudan ve kontrol edilebilir etkileşim sağlar  
+- UI bağımlılığını ortadan kaldırır  
+
+---
+
 ## 🎥 Kamera & Layout
 
 - Grid’e göre otomatik scale  
@@ -152,13 +177,14 @@ Amaç:
 
 ---
 
-## 🔊 Audio & FX Notu
+## 🎨 Visual & Audio Notu
 
-Case gereği audio ve VFX sistemleri minimum seviyede tutulmuştur.
+Case gereği audio, VFX ve animasyon sistemleri minimum seviyede tutulmuştur.
 
 - Event-driven basit SFX sistemi kullanılmıştır  
 - Particle efektleri temel geri bildirim amacıyla eklenmiştir  
-- Gelişmiş audio/visual polish bilinçli olarak yapılmamıştır  
+- Animasyonlar (drop, swap vb.) core gameplay odaklı, basit ve deterministik tutulmuştur  
+- Gelişmiş görsel ve işitsel polish bilinçli olarak yapılmamıştır  
 
 ---
 
@@ -199,13 +225,13 @@ Bu projede:
 Bu eksikler bilinçli olarak bırakılmıştır.
 
 Case kapsamında:
-- Odak core gameplay sistemleridir
-- UI, meta sistemler ve görsel polish kapsam dışıdır
+- Odak core gameplay sistemleridir  
+- UI, meta sistemler ve görsel polish kapsam dışıdır  
 
 Bu nedenle:
-- Gameplay doğruluğu
-- Sistem mimarisi
-- Performans ve stabilite
+- Gameplay doğruluğu  
+- Sistem mimarisi  
+- Performans ve stabilite  
 
 önceliklendirilmiş, diğer sistemler minimal tutulmuştur.
 
@@ -220,11 +246,19 @@ Bu nedenle:
 
 ---
 
+## 📝 Not
+
+Projede kullanılan background ve icon görselleri **nanobanana2** ile üretilmiştir.
+
+---
+
 ## 📌 Sonuç
 
-- Deterministic  
-- Stable  
-- Low allocation  
-- Event-driven  
+Bu projede:
 
-Core gameplay sistemi temiz, genişletilebilir ve production-ready mantıkta tasarlanmıştır.
+- Deterministic gameplay akışı  
+- Stabil ve öngörülebilir resolve sistemi  
+- Düşük allocation hedefi  
+- Event-driven mimari  
+
+odak alınarak core gameplay sistemi geliştirilmiştir.
