@@ -6,7 +6,7 @@ Unity 6000.3.11f1 ile geliştirilmiş, grid tabanlı bir match-3 puzzle oyununun
 
 ## 🎥 Gameplay Video
 
-👉 https://youtu.be/mfxmsKtx2y0
+[![Gameplay Video](https://img.youtube.com/vi/mfxmsKtx2y0/0.jpg)](https://youtu.be/mfxmsKtx2y0)
 
 ---
 
