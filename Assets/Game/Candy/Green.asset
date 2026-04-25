@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4ee6634e8e3df64caada195c896cbbd, type: 3}
+  m_Name: Green
+  m_EditorClassIdentifier: Assembly-CSharp::TileData
+  tileType: 2
+  normalSprite: {fileID: 21300000, guid: 86702a5f9f366d544a06a54bf37dae52, type: 3}
+  lineBlastSprite: {fileID: 21300000, guid: e6cd3c1a5a76259418ad804e3a5cadbf, type: 3}
